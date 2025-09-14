@@ -1,0 +1,48 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+}
+
+
+a {
+    color: #000;
+    transition: .4s;
+}
+
+
+
+
+.container {
+    background-color: #ddd;
+    width: 400px;
+    height: 100vh;
+}
+
+
+.sidebar {
+    display: block;
+    padding: 2rem;
+}
+
+
+.sidebar .logo {
+    border-bottom: 1px solid black;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+}
+
+
+.sidebar .sidebar-list a:hover {
+    color: #fff;
+}
+
+
+.sidebar .sidebar-list li{
+    list-style: none;
+    margin-bottom: 2rem;
+}
+
+
